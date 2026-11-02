@@ -30,4 +30,6 @@ bin/
 .DS_Store
 
 ### Other ###
+Examples/
+out/
 *.iml
