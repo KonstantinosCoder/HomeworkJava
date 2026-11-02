@@ -31,5 +31,8 @@ bin/
 
 ### Other ###
 Examples/
+<<<<<<< HEAD
 out/
+=======
+>>>>>>> 921cbc20a749994567e3027acda5b40edde3e938
 *.iml
